@@ -11,6 +11,34 @@ $db->select('*', 'users'); // SELECT * FROM `users`
 $db->select(['username', 'password'], 'users'); // SELECT `username`, `password` FROM `users`
 ```
 
+#### Handling results
+
+Each result is an instance of `p810\MySQL\Model\Row`.
+
+To access columns, use `Row::get()`, and supply either an array of column names or a single column name.
+
+```php
+$user->get(['username', 'password']);
+```
+
+Updates may be committed to the database by calling `Row::set()`. This method takes an associative array of columns to update and their values. Updates are only possible if a unique key and value are set on the object.
+
+```php
+$user->set([
+    'username' => 'Payton',
+    'about' => 'Lorem ipsum dolor sit amet...'
+]);
+```
+
+mysql-helper will look for a primary key to associate with the table when the object is constructed, following the pattern of the table's singular name suffixed with `_id` (eg `user_id`). This can only be found for queries if the column is apart of the result data.
+
+To specify a key to use to identify the row and enable updating through `set()`, call `Row::identifyBy()` and supply the column name, and value (if the column is not in the result data).
+
+```php
+$row->identifyBy('unique_column');
+$row->identifyBy('unique_column', 'unique_value'); // Assuming that unique_column was not selected
+```
+
 #### Conditionally finding rows
 
 ```php
