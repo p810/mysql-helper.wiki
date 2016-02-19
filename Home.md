@@ -4,8 +4,8 @@ Welcome to the wiki for mysql-helper! Here you will find documentation on how to
 
 ### Table of Contents
 
-* Installation
-* Connect to the database
+* [Installation](https://github.com/p810/mysql-helper/wiki/Installation)
+* [Connecting to the database](https://github.com/p810/mysql-helper/wiki/Connection)
 * Writing queries
 * Models
 * Relationship mapping
