@@ -1,3 +1,7 @@
+## Requirements
+
+This package requires a version of PHP >= 5.6 and for the PDO extension to be installed.
+
 ## Composer
 
 This package is available through [Packagist](https://packagist.org). If you're not familiar with Composer, I recommend reading the [introduction](https://getcomposer.org/doc/00-intro.md) to it, and learning the basics.
