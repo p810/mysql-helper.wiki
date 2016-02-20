@@ -59,8 +59,25 @@ $db->select('*', 'users')->orderAsc('user_id'); // SELECT * FROM `users` ORDER B
 $db->select('*', 'users')->limit(50); // SELECT * FROM `users` LIMIT 50;
 ```
 
-## Update
+### Update
 
 ```php
 $db->update('users', ['username' => 'Payton'])->where('username', 'NotPayton'); // UPDATE `users` SET `username` = 'Payton' WHERE `username` = 'NotPayton'
+```
+
+### Insert
+
+```php
+// INSERT INTO `users` (`username`, `password`) VALUES 'Payton', 'password'
+$db->insert('users', [
+    'username' => 'Payton',
+    'password' => 'password'
+]);
+```
+
+### Delete
+
+```php
+$db->delete('users'); // DELETE FROM `users`
+$db->delete('users')->where('user_id', 1); // DELETE FROM `users` WHERE `user_id` = 1
 ```
