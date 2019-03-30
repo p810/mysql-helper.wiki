@@ -1,4 +1,6 @@
-**Latest stable release:** v1.3.1 ([e89500a](https://github.com/p810/mysql-helper/commit/e89500ab2bcd9929a6abf3bcf08793efb8bb66b4)).
+**Latest stable release:** 2.1.1 ([a2f8eb](https://github.com/p810/mysql-helper/releases/tag/2.1.1)).
+
+> **Notice:** This documentation is out of date and hasn't been maintained in a while. The current documentation exists in the `docs/` subdirectory of the repo.
 
 Welcome to the wiki for mysql-helper! Here you will find documentation on how to use this package's query builder and ORM. I hope that it helps simplify database interaction for your next project.
 
